@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>My Image Gallery</h1>
+
+<div class="gallery">
+  <img src="Images/boat.jpg" alt="Boat">
+  <img src="Images/cablecar.jpg" alt="Cable Car">
+  <img src="Images/city.jpg" alt="City">
+  <img src="Images/mountain.jpg" alt="Mountain">
+  <img src="Images/sea.jpg" alt="Sea">
+</div>
+
+</body>
+</html>
